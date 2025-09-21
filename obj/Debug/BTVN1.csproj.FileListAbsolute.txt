@@ -1,0 +1,10 @@
+F:\Mon1\BTVN1\bin\Debug\BTVN1.exe.config
+F:\Mon1\BTVN1\bin\Debug\BTVN1.exe
+F:\Mon1\BTVN1\bin\Debug\BTVN1.pdb
+F:\Mon1\BTVN1\obj\Debug\BTVN1.csproj.AssemblyReference.cache
+F:\Mon1\BTVN1\obj\Debug\BTVN1.Form1.resources
+F:\Mon1\BTVN1\obj\Debug\BTVN1.Properties.Resources.resources
+F:\Mon1\BTVN1\obj\Debug\BTVN1.csproj.GenerateResource.cache
+F:\Mon1\BTVN1\obj\Debug\BTVN1.csproj.CoreCompileInputs.cache
+F:\Mon1\BTVN1\obj\Debug\BTVN1.exe
+F:\Mon1\BTVN1\obj\Debug\BTVN1.pdb
